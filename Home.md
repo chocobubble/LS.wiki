@@ -1,6 +1,8 @@
+<br>
+
 > 언리얼 엔진으로 제작한 개인 프로젝트의 위키입니다.
 
-<br><br>
+<br>
 
 # 게임 소개
 
@@ -17,16 +19,16 @@
 
 # 게임 로직 설명
 
-- [Document]
+### [Document](https://github.com/chocobubble/LooterShooter.wiki.git)
 
 
 ---
 
 <br>
 
-# 프로젝트 소스 링크
+# 프로젝트 소스 코드
 
-- 깃헙 주소 : [LooterShooter](https://github.com/chocobubble/LooterShooter/tree/main/Source/LooterShooter)
+### [LooterShooter](https://github.com/chocobubble/LooterShooter/tree/main/Source/LooterShooter)
 
 ---
 
