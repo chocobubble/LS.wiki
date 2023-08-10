@@ -19,7 +19,7 @@
 
 # 게임 로직 설명
 
-### [Document](https://github.com/chocobubble/LooterShooter.wiki.git)
+### [Document](https://github.com/chocobubble/LooterShooter/wiki/Document)
 
 
 ---
