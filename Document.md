@@ -29,6 +29,9 @@
 
 - 섹션 물체와 상호작용 시 레벨 내 섹션이 시작됩니다.
 
+![interact1](https://github.com/chocobubble/Test/assets/100405650/658f9cc2-7be0-442a-957c-91e16f02d4fe)
+![interact2](https://github.com/chocobubble/Test/assets/100405650/58e9e82e-6d3a-4e37-9146-db3e11b3b382)
+
 # 4. HUD
 
 - 플레이어의 스탯, 조준점, 장착 총기, 탄약 수 등을 나타냅니다.
@@ -70,3 +73,5 @@
 
 - 조준 방향으로 그래플링 훅은 발사합니다.
 - 그래플링 훅과 충돌하는 물체가 있다면 해당 물체 위치로 애니메이션 재생 후캐릭터가 이동합니다.
+
+![무제](https://github.com/chocobubble/Test/assets/100405650/e01f92b8-33de-44e1-b710-e622f7255d89)
