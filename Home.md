@@ -13,6 +13,12 @@
 
 ---
 
+<br>
+
+# 플레이 영상
+[![play](https://img.youtube.com/vi/greOcRCExUE/0.jpg)](https://youtu.be/greOcRCExUE)
+
+---
 
 <br>
 
