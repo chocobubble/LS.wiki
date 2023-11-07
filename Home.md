@@ -8,7 +8,7 @@
 > Wiki : [LS Wiki](https://github.com/chocobubble/LooterShooter/wiki)
 
 - 게임 장르 : looter shooter(RPG + TPS)  
-- 제작 기간 : 2023. 6. ~ 현재
+- 제작 기간 : 2023. 6. ~ 10.
 - 제작 인원 : 1인 (개인 프로젝트)
 - 사용 엔진 : Unreal Engine v5.2 
 - 언어 : C++
@@ -16,7 +16,7 @@
 ### 플레이 영상
 - 이미지 클릭 시 유튜브에서 영상이 실행됩니다.
 
-[![play](https://img.youtube.com/vi/greOcRCExUE/0.jpg)](https://youtu.be/greOcRCExUE)
+[![play](https://img.youtube.com/vi/KDOwoE6ikm4/0.jpg)](https://youtu.be/KDOwoE6ikm4)
 
 <br>
 
@@ -71,5 +71,5 @@
 <br><br>
 
 ## 게임 로직 설명
-- Document Wiki 에서 확인 가능합니다. 
+- 프로젝트의 각 기능 관련 자세한 내용은 Document Wiki 에서 확인 가능합니다. 
 [[Document 링크]](https://github.com/chocobubble/LooterShooter/wiki/Document)
