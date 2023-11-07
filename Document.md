@@ -31,15 +31,27 @@
 
 [코드 링크](https://github.com/chocobubble/LS/tree/main/Source/LooterShooter/Skill)
 
-# 2-1. 내용
+## 2-1. 내용
 
 - 스킬들은 공통 부모인 ```LSSkill```을 상속받아 구현했습니다. 
+- 스킬들은 MP를 소모하며, MP가 부족하거나 쿨다운 중일 때는 시전되지 않게 했습니다.
+
+## 2-2. 구현 사항
+
+- 수류탄 투척과 그래플링 훅을 구현했습니다.
+- 스킬들은 플레이어의 컴포넌트인 ```LSSkillComponent```에 의해 관리됩니다.
+
+### 2-2-1. 그래플링 훅
 
 ![GrapplingHook](https://github.com/chocobubble/Test/assets/100405650/cfb2050c-83a2-49c9-b982-d1b5cfb9be31)
 
 - 조준 방향으로 그래플링 훅은 발사합니다.
 - 그래플링 훅과 충돌하는 물체가 있다면 해당 물체 위치로 케이블 연결 후 캐릭터가 이동합니다.
 
+### 2-2-2. 수류탄 투척
+
+- 조준 방향으로 수류탄을 투척합니다.
+- 수류탄은 일정 시간 후에 터지며 범위 내 모든 몬스터들에게 데미지를 가합니다.
 
 
 <br>
@@ -69,6 +81,8 @@
 
 # 4. HUD
 
+[코드 링크](https://github.com/chocobubble/LS/tree/main/Source/LooterShooter/UI)
+
 - 플레이어의 스탯, 조준점, 장착 총기, 탄약 수 등을 나타냅니다.
 
 ## 관찰자 패턴
@@ -88,6 +102,8 @@
 <br>
 
 # 6. 아이템 룻
+
+[코드 링크](https://github.com/chocobubble/LS/tree/main/Source/LooterShooter/Interaction)
 
 ![itemloot](https://github.com/chocobubble/Test/assets/100405650/ce58559c-60cf-4ea7-bc16-f7e4083d0087)
 
